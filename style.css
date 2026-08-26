@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    background-color: #f5f0e6;
+    color: black;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px;
+    border-bottom: 2px solid #aaa;
+}
+
+header h1 {
+    margin: 0;
+    color: #24407b;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+#app > h2 {
+    margin: 0;
+    color: #24407b;
+}
+
+h2 {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+#toggle-tema {
+    width: 120px;
+    display: block;
+    margin-left: auto;
+    margin-bottom: 20px;
+}
+
+#layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+#layout > section {
+    background-color: #edcfed;
+    padding: 15px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+#cari-tugas {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+#daftar-tugas {
+    padding-left: 25px;
+}
+
+.tugas-item {
+    margin-bottom: 8px;
+    padding: 5px;
+}
+
+.tugas-item button {
+    margin-left: 10px;
+}
+
+#layout h3 {
+    margin-top: 0;
+    color: #5a7dc9;
+}
+
+#info-cuaca {
+    margin-top: 10px;
+}
+
+#status {
+    margin-bottom: 0;
+}
+textarea {
+    width: 95%;
+    height: 80px;
+}
+
+#daftar-catatan {
+    margin-top: 10px;
+}
+
+.catatan-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #e5cbe5;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+
+.catatan-item button {
+    margin-top: 8px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#kutipan-harian {
+    padding: 10px;
+    border: 1px solid #e5cbe5;
+    border-radius: 5px;
+    background-color: #fafafa;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #e5cbe5;
+    border-top: 1px solid #aaa;
+}
+
+#daftar-catatan {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    overflow-x: auto; 
+    padding-bottom: 10px; 
+    align-items: flex-start;
+}
+
+.catatan-item {
+    padding: 10px;
+    border: 1px solid #e5cbe5;
+    border-radius: 5px;
+    background-color: #fafafa;
+    width: 160px; 
+    flex-shrink: 0; 
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    word-break: break-word;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        margin: 10px auto;
+    }
+
+    #layout {
+        grid-template-columns: 1fr; 
+        gap: 15px;
+    }
+    button {
+        font-size: 16px; 
+    }
+
+    .catatan-item {
+        width: 140px; 
+    }
+}
